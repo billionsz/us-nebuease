@@ -1,0 +1,27 @@
+{
+  "file": "/workspace/billionsz-batch-7/sites/us-nebuease/index.html",
+  "title": "NebuEase® | USA Website",
+  "wordCount": 1974,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 0,
+  "missingFullStop": [],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 3.05,
+  "maxOverlapSibling": "nebuease",
+  "identicalSents": 4,
+  "identicalSamples": [
+    "nebuease: get nebuease up to 69 off",
+    "nebuease: what happens after i click the nebuease buy now button",
+    "nebuease: nebuease is a trademark of its owner"
+  ]
+}
