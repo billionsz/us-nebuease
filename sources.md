@@ -12,3 +12,7 @@
   2. NebuEase Official Product Page — https://nebuease.shop/products/portable-nebulizer
   3. NebuEase Official Store — https://www.nebuease.com/
   4. NebuEase Technical Specs — https://nebuease.net/
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://nebuease.shop/products/portable-nebulizer
